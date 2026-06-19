@@ -1,0 +1,18 @@
+[
+  {
+    "id": "default",
+    "name": "Default Store",
+    "path": "C:\\Users\\yooin\\Desktop\\cubici hexogen\\dbBackup",
+    "isDefault": true
+  },
+  {
+    "id": "manual",
+    "name": "Manual Snapshots",
+    "path": "C:\\Users\\yooin\\Desktop\\cubici hexogen\\dbBackup_manual"
+  },
+  {
+    "id": "scheduled",
+    "name": "Scheduled Archive",
+    "path": "C:\\Users\\yooin\\Desktop\\cubici hexogen\\dbBackup_scheduled"
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "colors": [
+    {
+      "id": "1",
+      "name": "Alizarin Crimson",
+      "hex": "#E02424"
+    },
+    {
+      "id": "2",
+      "name": "Cobalt Blue",
+      "hex": "#1C64F2"
+    },
+    {
+      "id": "3",
+      "name": "Emerald Green",
+      "hex": "#057A55"
+    },
+    {
+      "id": "4",
+      "name": "Amber Yellow",
+      "hex": "#D03801"
+    },
+    {
+      "id": "5",
+      "name": "Amethyst Purple",
+      "hex": "#7E3AF2"
+    },
+    {
+      "id": "1781860702094",
+      "name": "Deep Plum",
+      "hex": "#400040"
+    },
+    {
+      "id": "1781860741635",
+      "name": "Slate Blue",
+      "hex": "#3a6585"
+    },
+    {
+      "id": "1781860773872",
+      "name": "Khaki",
+      "hex": "#c6c639"
+    }
+  ],
+  "shapes": [
+    {
+      "id": "1",
+      "name": "Crimson Sun",
+      "type": "circle",
+      "colorId": "1",
+      "size": 80
+    },
+    {
+      "id": "2",
+      "name": "Deep Lake Square",
+      "type": "square",
+      "colorId": "2",
+      "size": 70
+    },
+    {
+      "id": "3",
+      "name": "Forest Mountain",
+      "type": "triangle",
+      "colorId": "3",
+      "size": 75
+    },
+    {
+      "id": "4",
+      "name": "Mystic Star",
+      "type": "star",
+      "colorId": "5",
+      "size": 90
+    },
+    {
+      "id": "5",
+      "name": "Yellow Hexagon",
+      "type": "hexagon",
+      "colorId": "4",
+      "size": 85
+    },
+    {
+      "id": "1781860816371",
+      "name": "Eclipse Orb",
+      "type": "circle",
+      "colorId": "1781860702094",
+      "size": 100
+    },
+    {
+      "id": "1781860849735",
+      "name": "Nebula Shard",
+      "type": "star",
+      "colorId": "1781860741635",
+      "size": 40
+    },
+    {
+      "id": "1781860907767",
+      "name": "Khaki Square",
+      "type": "square",
+      "colorId": "1781860773872",
+      "size": 100
+    }
+  ]
+}
